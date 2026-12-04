@@ -1,0 +1,6 @@
+{
+  "name": "SmartFleet Vahan",
+  "description": "Enterprise logistics and fleet dispatch platform with high-contrast bilingual Admin and Driver operations, hardware-backed session security, offline-first sync, and MDM readiness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

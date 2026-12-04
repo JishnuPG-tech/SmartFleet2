@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">SmartFleet Vahan</string>
+    <string name="content_desc_app_logo">SmartFleet Vahan enterprise logistics emblem</string>
+    <string name="content_desc_hero_banner">SmartFleet Vahan coastal highway freight corridor illustration</string>
+    <string name="content_desc_corridor_map">Interactive live route corridor telemetry map</string>
+    <string name="content_desc_signature_pad">Consignee delivery signature drawing pad</string>
+
+    <!-- Android Enterprise Managed Configuration Strings -->
+    <string name="mdm_api_base_url_title">Enterprise Fleet API Base URL</string>
+    <string name="mdm_api_base_url_desc">HTTPS base URL for the organization SmartFleet REST or Edge API.</string>
+    <string name="mdm_org_name_title">Organization Name</string>
+    <string name="mdm_org_name_desc">Display name of the logistics enterprise shown in fleet headers.</string>
+    <string name="mdm_strict_otp_title">Enforce Online OTP Verification</string>
+    <string name="mdm_strict_otp_desc">Require server verification for delivery OTPs when network is available.</string>
+    <string name="mdm_gps_interval_title">GPS Telemetry Interval (Seconds)</string>
+    <string name="mdm_gps_interval_desc">Minimum interval in seconds between active trip GPS pings (5-60).</string>
+</resources>
